@@ -1,0 +1,13 @@
+# Node dependencies (these folders are huge)
+/backend/node_modules
+/frontend/node_modules
+
+# Secrets (NEVER push your password!)
+/backend/.env
+
+# Vite build files
+/frontend/dist
+
+# System files
+.DS_Store
+Thumbs.db
